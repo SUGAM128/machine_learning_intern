@@ -9,7 +9,7 @@ arr2 = np.array([[1, 2, 3], [4, 5, 6]])
 print("2D Array:")
 print(arr2)
 
-# to create an array of zeros
+# to create an array of zeross
 zeros = np.zeros(5)
 print("Zeros:", zeros)
 
