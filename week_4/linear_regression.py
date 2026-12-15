@@ -17,6 +17,7 @@ data = {
               380000, 420000, 470000, 500000, 550000]
 }
 
+
 df = pd.DataFrame(data)
 
 X = df[["Area", "Bedrooms", "Bathrooms", "Floors", "Age"]]
