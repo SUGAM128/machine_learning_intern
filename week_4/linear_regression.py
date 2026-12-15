@@ -54,8 +54,6 @@ mse = mean_squared_error(y_test, y_pred)
 rmse = np.sqrt(mse)
 r2 = r2_score(y_test, y_pred)
 
-print("\nMODEL EVALUATION")
-print("----------------------")
 print("MAE:", round(mae, 2))
 print("MSE:", round(mse, 2))
 print("RMSE:", round(rmse, 2))
