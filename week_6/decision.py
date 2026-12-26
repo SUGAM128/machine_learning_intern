@@ -30,7 +30,6 @@ for depth in depth_values:
     print("Testing Accuracy:", accuracy_score(y_test, y_pred))
 
 model = DecisionTreeClassifier(max_depth=3, random_state=42)
-
 model.fit(X_train, y_train)
 
 plt.figure(figsize=(16, 9))
